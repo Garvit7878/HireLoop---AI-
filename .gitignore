@@ -1,0 +1,36 @@
+# ─── Node / Backend ───────────────────────────────────────────────────────────
+node_modules/
+dist/
+build/
+.env
+*.log
+npm-debug.log*
+
+# ─── Frontend (Vite) ─────────────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# ─── Python / AI Service ──────────────────────────────────────────────────────
+ai/venv/
+ai/__pycache__/
+ai/**/__pycache__/
+ai/**/*.pyc
+ai/.env
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+.pytest_cache/
+
+# ─── Prisma ───────────────────────────────────────────────────────────────────
+backend/.env
+backend/node_modules/
+
+# ─── OS / Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo

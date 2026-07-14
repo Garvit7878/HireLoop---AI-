@@ -3,7 +3,8 @@ uvicorn
 pydantic
 python-multipart
 pypdf
-google-generativeai
+groq
+langchain-groq
 langgraph
 langchain-core
 sentence-transformers
